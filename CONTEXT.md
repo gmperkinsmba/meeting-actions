@@ -19,3 +19,7 @@ The local rule set recognizes a limited set of action and decision phrases. It k
 ## Boundaries
 
 This version accepts pasted text in `[HH:MM:SS] Speaker: words` format. It does not transcribe audio, connect to meeting services, send tasks, invitations, or messages, or claim that its rules catch every commitment.
+
+## Local signing
+
+The optional per-app certificate fingerprint selects the same Keychain identity on each Mac build. The bundle identifier stays fixed. Signing failures stop the build.

@@ -60,3 +60,7 @@ MIT. See [LICENSE](LICENSE).
 For browser development, use the command and local address above. The native app targets macOS; other operating systems have not been tested.
 
 The app is now named Meeting Actions. Existing local data remains in `~/.local/share/meeting-commitments`.
+
+## Keep macOS permissions across local builds
+
+To reuse a signing identity, save its 40-character certificate SHA-1 fingerprint in `~/.config/macos-app-signing/io.github.gmperkinsmba.meeting-commitments`. Use a code-signing identity in your Mac keychain. Keep the private key in Keychain. Run the usual build command. The first change of identity can require new privacy approvals. If the configured signature fails verification, the build stops.
